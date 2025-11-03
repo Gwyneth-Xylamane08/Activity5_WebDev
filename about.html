@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Switzerland</title>
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    
+    .full-page-image {
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+      position: relative;
+    }
+
+    .full-page-image::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 1;
+    }
+
+    .image-caption {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 0 15px;
+    }
+
+    .image-caption h2 {
+      font-size: 2.5rem;
+      font-weight: 900;
+    }
+
+    .image-caption p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    
+    .section-padding {
+      margin-top: 100px;
+      margin-bottom: 80px;
+      text-align: center;
+      color: #fff;
+    }
+
+    .section-title {
+      font-size: 3rem;
+      font-weight: 900;
+      background: linear-gradient(45deg, #00ff7f, #1e90ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 30px;
+    }
+
+    .section-padding p {
+      font-size: 1.2rem;
+      max-width: 850px;
+      margin: 0 auto 15px auto;
+      color: #e0e0e0;
+      line-height: 1.7;
+    }
+
+    
+    @media (max-width: 992px) {
+      .section-title {
+        font-size: 2.4rem;
+      }
+      .section-padding p {
+        font-size: 1.1rem;
+        padding: 0 15px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .image-caption h2 {
+        font-size: 1.8rem;
+      }
+      .image-caption p {
+        font-size: 1rem;
+        padding: 0 10px;
+      }
+      .section-title {
+        font-size: 2rem;
+      }
+      .section-padding p {
+        font-size: 1rem;
+      }
+    }
+
+    html, body {
+      scroll-behavior: smooth;
+      background-color: #000;
+    }
+
+    .footer-showcase {
+      color: #fff;
+      background: #111;
+    }
+  </style>
+</head>
+
+<body>
+  
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="fas fa-mountain"></i> Switzerland
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="cities.html">Cities</a></li>
+          <li class="nav-item"><a class="nav-link" href="culture.html">Culture</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="section-padding" style="margin-top: 80px;">
+    <div class="container">
+      <h2 class="section-title text-center mb-5">About Switzerland</h2>
+      <p class="lead text-center text-light">
+        Switzerland is a landlocked country in Central Europe, renowned for its stunning Alpine landscapes, pristine lakes, and charming cities. It shares borders with Germany, France, Italy, Austria, and Liechtenstein — making it a crossroads of diverse European cultures.
+
+With four official languages — German, French, Italian, and Romansh — Switzerland embraces a unique blend of traditions, cuisines, and regional lifestyles. Its cities, such as Zurich, Geneva, and Bern, seamlessly combine medieval charm with modern innovation.
+      </p>
+      <p class="text-center text-light mb-5">
+        With four official languages and a rich cultural heritage, it offers unforgettable natural beauty, outdoor adventures, and world-class hospitality .  Switzerland’s quality of life, safety, and hospitality make it one of the most admired destinations in the world. Whether for adventure, relaxation, or culture, the Swiss experience is one of elegance, harmony, and timeless beauty.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Geography and Nature</h2>
+      <p>
+        Switzerland is bordered by Germany, France, Italy, Austria, and Liechtenstein. The country’s landscape is dominated by the majestic Alps in the south and the Jura Mountains in the northwest. Between these ranges lies the Swiss Plateau — home to most of the population and major cities like Zurich, Bern, and Geneva.
+      </p>
+      <p>
+        With over 1,500 lakes, including Lake Geneva and Lake Lucerne, Switzerland is a paradise for nature lovers, offering clean air, crystal-clear waters, and lush green valleys.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Economy and Innovation</h2>
+      <p>
+        Switzerland has one of the most stable and prosperous economies in the world. It is famous for its banking system, luxury watches, and high-quality products like Swiss chocolate and cheese.
+      </p>
+      <p>
+        The country also excels in innovation and technology, consistently ranking among the top in global innovation indexes. Its education system and research institutions attract students and professionals from around the world.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="section-padding">
+    <div class="container">
+      <h2 class="section-title">Tourism and Travel</h2>
+      <p>
+        Tourism plays a vital role in Switzerland’s economy. Visitors are drawn to world-famous destinations like Zermatt, Interlaken, and Lucerne for skiing, hiking, and breathtaking scenery.
+      </p>
+      <p>
+        The efficient Swiss transport system — trains, cable cars, and scenic routes — makes it easy for travelers to explore the country’s natural wonders and charming cities.
+      </p>
+    </div>
+  </section>
+
+  
+  <section class="full-page-image" style="background-image: url('images/matterhorn.jpg');">
+    <div class="image-caption">
+      <h2>Matterhorn, Zermatt</h2>
+      <p>The iconic Swiss peak, symbolizing the breathtaking beauty and adventure of the Alps.</p>
+    </div>
+  </section>
+
+  <section class="full-page-image" style="background-image: url('images/lucerne-lake.jpg');">
+    <div class="image-caption">
+      <h2>Lake Lucerne</h2>
+      <p>A tranquil lake surrounded by mountains, offering postcard-perfect scenery and charm.</p>
+    </div>
+  </section>
+
+  <section class="full-page-image" style="background-image: url('images/interlaken.jpg');">
+    <div class="image-caption">
+      <h2>Interlaken</h2>
+      <p>The adventure capital of Switzerland, nestled between two stunning lakes.</p>
+    </div>
+  </section>
+
+  
+  <footer class="footer-showcase text-center py-3">
+    <p>&copy; 2025 Switzerland Travel | Gwyneth Mabini</p>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
